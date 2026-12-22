@@ -1,0 +1,8 @@
+Classify the customer support ticket into one of these categories:
+Billing, Technical, Account, General.
+
+
+Ticket: {ticket}
+
+
+Return the category only.
